@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+reportlab
+Faker
+python-multipart
+requests
+psutil
+pydantic
